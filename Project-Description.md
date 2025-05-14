@@ -1,0 +1,3 @@
+The project's purpose is to develop a centrally controlled fire/smoke alarm system. This would be useful for multistory houses or public spaces, i.e. a hospital or office building where independently operating fire alarms would not suffice in warning the entire building of the imminent threat. A sensor node will collect both temperature and gas data. This will be transmitted to a base node which will use intelligent algorithms and data fusion to determine whether there may be a fire, this will then be passed to an online viewer as well as a handheld viewer device, this handheld device will also play an alarm when there is a fire and display the temperature when there is not. 
+
+ 
